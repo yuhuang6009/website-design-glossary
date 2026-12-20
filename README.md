@@ -68,3 +68,9 @@
 | 响应式 / 断点 | Responsive / Breakpoint | 不同屏幕尺寸自动变布局；`sm/md/lg` 就是断点 |
 
 更多词见 [03-通用术语表.md](./03-通用术语表.md)。
+
+---
+
+## License
+
+[MIT](./LICENSE) © 2026 yuhuang6009
